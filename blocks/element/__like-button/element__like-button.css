@@ -1,0 +1,14 @@
+.element__like-button {
+  width: 22px;
+  height: 19px;
+  padding: 0;
+  border: none;
+  background: transparent url(../../../images/like-icon.svg) center / contain no-repeat;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: opacity 0.2s ease;
+}
+
+.element__like-button:hover {
+  opacity: 0.5;
+}

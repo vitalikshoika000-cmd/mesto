@@ -1,0 +1,29 @@
+.popup__submit-button {
+  width: 100%;
+  min-height: 50px;
+  margin-top: 18px;
+  padding: 14px 16px;
+  border: none;
+  border-radius: 2px;
+  background-color: #000000;
+  color: #ffffff;
+  font-family: inherit;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 1.22;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+
+.popup__submit-button:hover {
+  opacity: 0.8;
+}
+
+@media screen and (max-width: 618px) {
+  .popup__submit-button {
+    min-height: 46px;
+    margin-top: 15px;
+    font-size: 14px;
+    line-height: 1.21;
+  }
+}
