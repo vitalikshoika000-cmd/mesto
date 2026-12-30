@@ -1,0 +1,23 @@
+.profile__info {
+  display: grid;
+  grid-template-columns: minmax(0, max-content) 24px;
+  column-gap: 18px;
+  row-gap: 16px;
+  align-items: baseline;
+  margin-right: auto;
+  padding-right: 20px;
+  min-width: 0;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+@media screen and (max-width: 618px) {
+  .profile__info {
+    grid-template-columns: minmax(0, max-content) 18px;
+    column-gap: 10px;
+    row-gap: 14px;
+    justify-content: center;
+    margin: 0 0 36px;
+    padding-right: 0;
+  }
+}
